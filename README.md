@@ -1,32 +1,36 @@
-# My Advent of AI Slop entry
+# The Public Detective: It's All Connected
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Day 15 of [Advent of AI Slop](https://advent-of-slop.quesma.com), "Public detective".
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+A corkboard pinned with twelve real conspiracy theories: Phantom Time, Finland and Bielefeld not existing, Birds
+Aren't Real, the staged moon landing, Flat Earth, Area 51, Paul is dead, Avril's replacement, Denver Airport's
+bunkers, Mattress Firm and the Shakespeare authorship question. Drag red string from one case to another and a sticky
+note explains, with unshakeable numerology, how they are connected. Keep going until the paranoia meter fills up,
+the lights flicker and the birds start flying past with their red lights blinking. Tap a case to open its file.
 
-## Publishing
+Satire. It plays along and debunks nothing.
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+Live: https://malgorzatapiotrowska-art.github.io/advent-of-slop-15-public-detective/
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+## Sources
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+- The theories are well-known ones; summaries written from general knowledge, e.g. Wikipedia's
+  [list of conspiracy theories](https://en.wikipedia.org/wiki/List_of_conspiracy_theories),
+  [Phantom time hypothesis](https://en.wikipedia.org/wiki/Phantom_time_hypothesis),
+  [Bielefeld conspiracy](https://en.wikipedia.org/wiki/Bielefeld_conspiracy),
+  [Birds Aren't Real](https://en.wikipedia.org/wiki/Birds_Aren%27t_Real),
+  [Finland conspiracy theory](https://en.wikipedia.org/wiki/Finland_conspiracy_theory).
+- Fonts: [Permanent Marker](https://fonts.google.com/specimen/Permanent+Marker) and
+  [Special Elite](https://fonts.google.com/specimen/Special+Elite) from Google Fonts.
+- Pictures are emoji; cork, paper, pins and string are CSS and SVG.
 
-## More
+## How it was made
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+Built by Claude Opus 5.5 (Anthropic), working as an agent in Claude, from a one-line brief ("real conspiracy
+theories, play along"). Vite and TypeScript, no other libraries. Roughly 150k tokens, including setup and testing.
 
 ```sh
 pnpm install
-pnpm dev      # http://localhost:5173/
+pnpm dev
 pnpm build
 ```
